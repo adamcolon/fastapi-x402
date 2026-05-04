@@ -80,7 +80,7 @@ NETWORK_CONFIGS: Dict[str, NetworkConfig] = {
                 name="USDC",
                 symbol="USDC",
                 decimals=6,
-                eip712_name="USDC",
+                eip712_name="USD Coin",
                 eip712_version="2",
             )
         },
